@@ -68,3 +68,5 @@ Random Forest performed best. Logistic Regression and SVM are very close to each
 ## Data and model versioning
 
 Git stores the code and the small `.dvc` pointer files. DVC stores the datasets and models.
+
+The notebook `notebooks/analysis.ipynb` shows the data overview, class balance and model comparison.
