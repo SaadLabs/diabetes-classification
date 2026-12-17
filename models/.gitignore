@@ -1,1 +1,4 @@
 /scaler.joblib
+/logistic_regression.joblib
+/random_forest.joblib
+/svm.joblib

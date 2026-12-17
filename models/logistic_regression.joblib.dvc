@@ -1,0 +1,5 @@
+outs:
+- md5: ca1b1a22e6cfb4ad59d38dd915ad12fb
+  size: 1440
+  hash: md5
+  path: logistic_regression.joblib

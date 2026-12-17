@@ -1,0 +1,5 @@
+outs:
+- md5: a599211d29fed04fa5c4d7a124bef63a
+  size: 151404
+  hash: md5
+  path: svm.joblib

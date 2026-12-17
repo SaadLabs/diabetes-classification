@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall
+logistic_regression,0.96,0.9856,0.952
+random_forest,1.0,1.0,1.0
+svm,0.958,0.9809,0.9536
