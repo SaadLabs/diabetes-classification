@@ -13,6 +13,7 @@ data/scaled/   Min-Max scaled train and test sets (DVC)
 data/smote/    SMOTE-balanced training set (DVC)
 models/        scaler and three trained models (DVC)
 src/           preprocess.py, train.py
+notebooks/     analysis.ipynb
 reports/       results.csv
 ```
 
@@ -24,13 +25,15 @@ Tested with Python 3.13.
 python -m venv .venv
 .venv\Scripts\activate
 python -m pip install -r requirements.txt
-dvc pull
 python src/preprocess.py
 python src/train.py
 ```
 
-The DVC remote is a local folder, so `dvc pull` works only on the author's machine.
-On another machine, place `diabetes.csv` in `data/raw/`, skip `dvc pull` and run the two scripts.
+Before running, place `diabetes.csv` in `data/raw/`. The DVC remote is a local folder, so
+`dvc pull` works only on the author's machine.
+
+The notebook [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb) shows the data overview,
+class balance, model comparison and confusion matrices.
 
 ## Preprocessing
 
@@ -69,4 +72,19 @@ Random Forest performed best. Logistic Regression and SVM are very close to each
 
 Git stores the code and the small `.dvc` pointer files. DVC stores the datasets and models.
 
-The notebook `notebooks/analysis.ipynb` shows the data overview, class balance and model comparison.
+Tracked with DVC (`dvc list . --dvc-only -R`):
+
+```
+data/raw/diabetes.csv
+data/split/train.csv
+data/split/test.csv
+data/scaled/train.csv
+data/scaled/test.csv
+data/smote/train.csv
+models/scaler.joblib
+models/logistic_regression.joblib
+models/random_forest.joblib
+models/svm.joblib
+```
+
+`dvc status -c` output: `Cache and remote 'origin' are in sync.`
