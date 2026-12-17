@@ -29,7 +29,8 @@ python src/preprocess.py
 python src/train.py
 ```
 
-`dvc pull` needs access to the configured DVC remote.
+The DVC remote is a local folder, so `dvc pull` works only on the author's machine.
+On another machine, place `diabetes.csv` in `data/raw/`, skip `dvc pull` and run the two scripts.
 
 ## Preprocessing
 
